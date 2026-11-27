@@ -5,6 +5,7 @@
 <p align="center">
   <a href="./README.md"><img src="https://img.shields.io/badge/🇧🇷_Português-Ler_em_Português-1f2937?style=for-the-badge" alt="Ler em Português" /></a>
   <a href="./README.en.md"><img src="https://img.shields.io/badge/🇺🇸_English-Active-2563eb?style=for-the-badge" alt="English (Active)" /></a>
+  <a href="https://lucas-baumann.github.io/Site-para-adocao-de-animais/"><img src="https://img.shields.io/badge/🌐_Live_Demo-GitHub_Pages-00BC8C?style=for-the-badge" alt="Live Demo" /></a>
 </p>
 
 <p align="center">
