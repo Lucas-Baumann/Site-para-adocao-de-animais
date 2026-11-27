@@ -24,6 +24,16 @@
 
 ---
 
+## 🖼️ Prévia das Telas
+
+| Home | Galeria de Adoção (com filtros) |
+| :---: | :---: |
+| ![Home](./docs/screenshots/home.png) | ![Pets](./docs/screenshots/pets.png) |
+| **Doações via PIX** | **Contato** |
+| ![Doações](./docs/screenshots/donate.png) | ![Contato](./docs/screenshots/contact.png) |
+
+---
+
 ## ✨ Funcionalidades & Páginas
 
 | Rota | Página | Descrição |
@@ -87,8 +97,6 @@ npm install
 # 3. Inicie o servidor de desenvolvimento
 npm run dev
 ```
-
-> **Nota:** caso o `package.json` não esteja presente no clone, inicialize o ambiente Vite/React com as dependências usadas no código (`react`, `react-dom`, `react-router-dom`, `lucide-react`, `tailwindcss`, `vite`, `typescript`).
 
 ---
 

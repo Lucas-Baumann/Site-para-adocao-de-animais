@@ -24,6 +24,16 @@
 
 ---
 
+## 🖼️ Screenshots
+
+| Home | Pet Adoption Gallery (with filters) |
+| :---: | :---: |
+| ![Home](./docs/screenshots/home.png) | ![Pets](./docs/screenshots/pets.png) |
+| **PIX Donations** | **Contact** |
+| ![Donations](./docs/screenshots/donate.png) | ![Contact](./docs/screenshots/contact.png) |
+
+---
+
 ## ✨ Features & Pages
 
 | Route | Page | Description |
@@ -87,8 +97,6 @@ npm install
 # 3. Start the development server
 npm run dev
 ```
-
-> **Note:** if `package.json` is not present in the cloned repository, initialize a Vite + React + TypeScript project with the dependencies imported in `src/` (`react`, `react-dom`, `react-router-dom`, `lucide-react`, `tailwindcss`, `vite`, `typescript`).
 
 ---
 
